@@ -1,14 +1,16 @@
 {
-  "name": "cm-forever",
+  "name": "open-manager",
   "version": "0.0.0",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
     "tsc": "tsc --noEmit",
-    "check": "npm run tsc && npm run lint && npm run format && npm run build",
+    "check": "npm run validate",
+    "validate": "npm run tsc && npm run lint && npm run format:check && npm run build",
     "serve": "vite preview",
     "lint": "eslint . --ext .ts,.tsx",
-    "format": "prettier --write ."
+    "format:check": "prettier --no-error-on-unmatched-pattern --check \"*.{html,json,md}\" \".*.{json,md,yml,yaml}\" \"src/**/*.{ts,tsx,css}\" \"docs/**/*.md\" \".github/**/*.{md,yml,yaml}\"",
+    "format": "prettier --no-error-on-unmatched-pattern --write \"*.{html,json,md}\" \".*.{json,md,yml,yaml}\" \"src/**/*.{ts,tsx,css}\" \"docs/**/*.md\" \".github/**/*.{md,yml,yaml}\""
   },
   "dependencies": {
     "react": "^18.2.0",

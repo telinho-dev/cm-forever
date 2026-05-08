@@ -3,8 +3,12 @@ import ReactDOM from 'react-dom/client';
 import { createBrowserRouter, RouterProvider } from 'react-router';
 import App, {
   ClubPage,
+  ConfirmManagerPage,
   GameCreatedPage,
+  IntroPage,
+  ManagerNationalityPage,
   ManagerSetupPage,
+  ManagerStatusPage,
   NewGamePage,
   SelectClubsPage,
   SettingsPage,
@@ -15,6 +19,10 @@ import './styles.css';
 const router = createBrowserRouter([
   {
     path: '/',
+    element: <IntroPage />,
+  },
+  {
+    path: '/menu',
     element: <App />,
   },
   {
@@ -36,6 +44,18 @@ const router = createBrowserRouter([
   {
     path: '/manager-setup',
     element: <ManagerSetupPage />,
+  },
+  {
+    path: '/manager-nationality',
+    element: <ManagerNationalityPage />,
+  },
+  {
+    path: '/confirm',
+    element: <ConfirmManagerPage />,
+  },
+  {
+    path: '/manager-status',
+    element: <ManagerStatusPage />,
   },
   {
     path: '/game',
