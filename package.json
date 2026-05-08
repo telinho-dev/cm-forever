@@ -1,24 +1,34 @@
 {
-  "name": "my-vite-ts",
+  "name": "cm-forever",
   "version": "0.0.0",
   "scripts": {
-    "dev": "tsc && vite",
+    "dev": "vite",
     "build": "tsc && vite build",
-    "serve": "vite preview"
+    "tsc": "tsc --noEmit",
+    "check": "npm run tsc && npm run lint && npm run format && npm run build",
+    "serve": "vite preview",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write ."
   },
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "vite": "^4.0.0"
+    "react-router": "^7.15.0"
   },
   "devDependencies": {
     "@types/node": "^18.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
     "@typescript-eslint/eslint-plugin": "^5.0.0",
     "@typescript-eslint/parser": "^5.0.0",
-    "@vitejs/plugin-react": "^2.0.0",
+    "@vitejs/plugin-react": "^3.0.0",
     "eslint": "^8.0.0",
     "eslint-config-prettier": "^8.0.0",
     "eslint-plugin-prettier": "^4.0.0",
-    "prettier": "^2.0.0"
+    "eslint-plugin-react": "^7.0.0",
+    "eslint-plugin-react-hooks": "^4.0.0",
+    "prettier": "^2.0.0",
+    "typescript": "^5.5.0",
+    "vite": "^4.0.0"
   }
 }

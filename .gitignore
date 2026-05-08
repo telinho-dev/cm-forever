@@ -1,0 +1,7 @@
+.aider*
+node_modules/
+dist/
+coverage/
+reference/local/
+*.iso
+.DS_Store
