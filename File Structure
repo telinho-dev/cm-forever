@@ -1,0 +1,13 @@
+my-vite-ts/
+├── node_modules/
+├── public/
+│   └── vite.svg
+├── src/
+│   ├── assets/
+│   │   └── logo.png
+│   ├── main.ts
+│   └── index.html
+├── .gitignore
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
